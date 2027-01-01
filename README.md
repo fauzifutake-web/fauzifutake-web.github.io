@@ -1,1 +1,0 @@
-# fauzifutake-web.github.io
